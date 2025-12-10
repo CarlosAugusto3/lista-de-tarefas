@@ -1,0 +1,163 @@
+/* === ESTILO GERAL === */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #1a2e4b, #4a90e2);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: #333;
+}
+
+/* === CONTAINER === */
+.container {
+    background: #ffffff;
+    width: 450px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0px 8px 25px rgba(0,0,0,0.2);
+    animation: fadeIn 0.4s ease-in-out;
+}
+
+/* === TÍTULO === */
+h1 {
+    text-align: center;
+    margin-top: 0;
+    font-size: 28px;
+    color: #1a2e4b;
+    font-weight: 600;
+}
+
+/* === CONTADORES === */
+.counters {
+    background: #1e293b;
+    padding: 15px;
+    margin-bottom: 20px;
+    color: white;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-around;
+    font-size: 1.1rem;
+    border: 2px solid #334155;
+}
+
+.counters p {
+    margin: 0;
+}
+
+/* === INPUT + BOTÃO === */
+.input-area {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.input-area input {
+    flex: 1;
+    padding: 12px;
+    font-size: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+    transition: 0.2s;
+}
+
+.input-area input:focus {
+    border-color: #4a90e2;
+    box-shadow: 0 0 8px rgba(74,144,226,0.3);
+}
+
+button {
+    background: #4a90e2;
+    border: none;
+    color: white;
+    padding: 12px 16px;
+    font-size: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s;
+    font-weight: 500;
+}
+
+button:hover {
+    background: #1a76d2;
+    transform: scale(1.03);
+}
+
+/* === LISTA DE TAREFAS === */
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.task-item {
+    background: #f9fafc;
+    padding: 14px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-left: 5px solid #4a90e2;
+    transition: 0.3s ease;
+    animation: slideIn 0.3s ease-out;
+}
+
+/* === QUANDO A TAREFA ESTÁ CONCLUÍDA === */
+.task-item.completed {
+    background: #c7f5c7;
+    color: #2d6a2d;
+    text-decoration: line-through;
+    border-left-color: #2ecc71;
+    transform: scale(1.02);
+}
+
+/* === BOTÕES DE AÇÃO === */
+.actions {
+    display: flex;
+    gap: 8px;
+}
+
+.finish-btn {
+    background: #2ecc71;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.finish-btn:hover {
+    background: #28b163;
+}
+
+.delete-btn {
+    background: #ff4d4d;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.delete-btn:hover {
+    background: #d93636;
+}
+
+/* === ANIMAÇÕES === */
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes slideIn {
+    from { opacity:0; transform: translateX(-10px); }
+    to { opacity:1; transform: translateX(0); }
+}

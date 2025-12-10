@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Lista de Tarefas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="counters">
+            <p><strong>Total de tarefas:</strong> <span id="total-tasks">0</span></p>
+            <p><strong>Tarefas pendentes:</strong> <span id="pending-tasks">0</span></p>
+            <p><strong>Tarefas concluídas:</strong> <span id="completed-tasks">0</span></p>
+        </div>
+
+        <h1>Lista de Tarefas</h1>
+
+        <div class="input-area">
+            <input type="text" id="taskInput" placeholder="Digite uma tarefa">
+            <button onclick="addTask()">Adicionar</button>
+        </div>
+
+        <ul id="taskList"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
